@@ -11,8 +11,24 @@ Current stage: add-on v0.2, one Manifest V3 source for Firefox and Chrome (`exte
     npm test           # duplicate check on samples/
 
 `extension/manifest.json` is shared; `extension/manifest.firefox.json` holds the Firefox-only keys
-(gecko id, Firefox 127+ so mail.google.com access is granted at install, data collection: none).
+(gecko id, Firefox 140+: mail.google.com access granted at install (127+) and the data_collection_permissions key (140+, Android 142+), data collection: none).
 Lint the Firefox build: `npx web-ext@8 lint --source-dir dist/firefox`.
+
+## Install (users)
+Get the files from the [latest release](https://github.com/vlads-garage/no-more-re-re-re/releases/latest).
+
+**Firefox:** open the `.xpi` file in Firefox and confirm. It is signed by Mozilla and updates are manual
+(install the new `.xpi`).
+
+**Chrome / Edge / Brave** (not in the Chrome Web Store, so it runs in developer mode):
+1. Download `thread-chat-view-chrome-<version>.zip` and unzip it to a folder you keep
+   (do not delete the folder later, Chrome loads the add-on from it).
+2. Open `chrome://extensions` (Edge: `edge://extensions`) and turn on **Developer mode**.
+3. Press **Load unpacked** and pick the unzipped folder (the one with `manifest.json` in it).
+4. Open a thread in Gmail and use the Email / Chat toggle next to the subject.
+
+To update: unzip the new version over the same folder, then press the reload icon on the add-on card.
+Chrome may show a "developer mode extensions" notice on start; that is expected.
 
 ## Install for testing
 - Firefox: `about:debugging#/runtime/this-firefox` -> "Load Temporary Add-on..." -> `dist/firefox/manifest.json`
