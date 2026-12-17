@@ -1,0 +1,47 @@
+<!doctype html><meta charset="utf-8"><title>Icon options</title>
+<style>
+body{margin:0;font:13px/1.45 system-ui,sans-serif;color:var(--foreground,#1f2328)}
+.g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media(max-width:560px){.g{grid-template-columns:1fr}}
+.c{border:1px solid var(--border,#ddd);border-radius:var(--radius,10px);padding:12px;text-align:center}
+.h{font-weight:600;margin-bottom:8px}
+.sizes{display:flex;align-items:flex-end;justify-content:center;gap:14px}
+.sm{display:flex;gap:6px;align-items:center;justify-content:center;margin-top:8px}
+.tb{display:inline-flex;gap:6px;padding:4px 8px;border-radius:6px}
+.tb.l{background:#f1f3f4}.tb.d{background:#2b2b2b}
+</style>
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <!-- A: two chat bubbles -->
+    <symbol id="A" viewBox="0 0 128 128">
+      <rect x="8" y="8" width="112" height="112" rx="26" fill="#1a73e8"/>
+      <path d="M26 34h52a10 10 0 0 1 10 10v22a10 10 0 0 1-10 10H46l-14 12v-12h-6a10 10 0 0 1-10-10V44a10 10 0 0 1 10-10z" fill="#fff"/>
+      <path d="M58 62h44a10 10 0 0 1 10 10v16a10 10 0 0 1-10 10h-4v10l-12-10H58a10 10 0 0 1-10-10V72a10 10 0 0 1 10-10z" fill="#bfe8cf"/>
+    </symbol>
+    <!-- B: envelope that ends in a chat tail -->
+    <symbol id="B" viewBox="0 0 128 128">
+      <rect x="8" y="8" width="112" height="112" rx="26" fill="#fff" stroke="#dadce0" stroke-width="3"/>
+      <path d="M24 36h80a8 8 0 0 1 8 8v40a8 8 0 0 1-8 8H56l-18 16V92H24a8 8 0 0 1-8-8V44a8 8 0 0 1 8-8z" fill="#1a73e8"/>
+      <path d="M20 42l44 30 44-30" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <!-- C: bubble with timeline lines -->
+    <symbol id="C" viewBox="0 0 128 128">
+      <rect x="8" y="8" width="112" height="112" rx="26" fill="#0b57d0"/>
+      <path d="M30 28h68a12 12 0 0 1 12 12v40a12 12 0 0 1-12 12H58l-20 16V92h-8a12 12 0 0 1-12-12V40a12 12 0 0 1 12-12z" fill="#fff"/>
+      <rect x="32" y="44" width="40" height="9" rx="4.5" fill="#1a73e8"/>
+      <rect x="56" y="60" width="40" height="9" rx="4.5" fill="#34a853"/>
+      <rect x="32" y="76" width="30" height="9" rx="4.5" fill="#1a73e8"/>
+    </symbol>
+  </defs>
+</svg>
+<div class="g">
+  <div class="c"><div class="h">A · two bubbles</div>
+    <div class="sizes"><svg width="96" height="96"><use href="#A"/></svg><svg width="48" height="48"><use href="#A"/></svg></div>
+    <div class="sm"><span class="tb l"><svg width="16" height="16"><use href="#A"/></svg></span><span class="tb d"><svg width="16" height="16"><use href="#A"/></svg></span></div></div>
+  <div class="c"><div class="h">B · envelope → chat</div>
+    <div class="sizes"><svg width="96" height="96"><use href="#B"/></svg><svg width="48" height="48"><use href="#B"/></svg></div>
+    <div class="sm"><span class="tb l"><svg width="16" height="16"><use href="#B"/></svg></span><span class="tb d"><svg width="16" height="16"><use href="#B"/></svg></span></div></div>
+  <div class="c"><div class="h">C · bubble with timeline</div>
+    <div class="sizes"><svg width="96" height="96"><use href="#C"/></svg><svg width="48" height="48"><use href="#C"/></svg></div>
+    <div class="sm"><span class="tb l"><svg width="16" height="16"><use href="#C"/></svg></span><span class="tb d"><svg width="16" height="16"><use href="#C"/></svg></span></div></div>
+</div>

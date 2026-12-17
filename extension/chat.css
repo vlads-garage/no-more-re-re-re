@@ -1,0 +1,50 @@
+/* Chat timeline styles, all scoped under .gtv */
+.gtv {
+  --gtv-them: #ffffff; --gtv-mine: #d9f2e4; --gtv-ink: #1f2328; --gtv-mut: #6b7280; --gtv-line: #e3e5e8;
+  --gtv-acc: #1a73e8; --gtv-bg: transparent;
+  color: var(--gtv-ink); font: 14px/1.45 "Google Sans Text", Roboto, system-ui, sans-serif;
+  background: var(--gtv-bg);
+}
+.gtv.gtv-dark { --gtv-them: #2a2d33; --gtv-mine: #1f3a2c; --gtv-ink: #e6e6e6; --gtv-mut: #9aa0a6; --gtv-line: #3a3e45; --gtv-acc: #8ab4f8; }
+.gtv-list { max-width: 820px; margin: 0 auto; padding: 8px 16px 24px; display: flex; flex-direction: column; gap: 6px; }
+.gtv-day { align-self: center; font-size: 12px; color: var(--gtv-mut); margin: 12px 0 4px; }
+.gtv-row { display: flex; }
+.gtv-row.gtv-me { justify-content: flex-end; }
+.gtv-av { flex: 0 0 28px; width: 28px; height: 28px; border-radius: 50%; margin: 2px 8px 0 0; object-fit: cover;
+  color: #fff; font: 600 13px/28px "Google Sans", Roboto, system-ui, sans-serif; text-align: center; }
+.gtv-av-gap { visibility: hidden; }
+.gtv-bubble { max-width: 78%; background: var(--gtv-them); border: 1px solid var(--gtv-line); border-radius: 14px; padding: 7px 12px 5px; }
+.gtv-me .gtv-bubble { background: var(--gtv-mine); }
+.gtv-who { font-weight: 600; font-size: 13px; margin-bottom: 2px; }
+.gtv-to { font-size: 10.5px; color: var(--gtv-mut); opacity: .65; margin: -2px 0 3px; }
+.gtv-text { overflow-wrap: anywhere; white-space: normal; }
+.gtv-text a { color: var(--gtv-acc); text-decoration: none; }
+.gtv-text a:hover { text-decoration: underline; }
+.gtv-text > .gtv-p { margin-top: 8px; }
+.gtv-text > :first-child { margin-top: 0; }
+.gtv-at { background: color-mix(in srgb, var(--gtv-acc) 16%, transparent); color: var(--gtv-acc); border-radius: 4px; padding: 0 3px; font-weight: 500; }
+.gtv-name-me { background: linear-gradient(transparent 60%, color-mix(in srgb, #f9ab00 45%, transparent) 60%); padding: 0 1px; }
+.gtv-at-me { background: color-mix(in srgb, #f9ab00 28%, transparent); color: inherit; }
+.gtv-text ol, .gtv-text ul { margin: 2px 0 4px; padding-left: 22px; }
+.gtv-text li { margin: 2px 0; }
+.gtv-sub { margin: 2px 0 4px; padding-left: 10px; border-left: 2px solid var(--gtv-line); }
+.gtv-ind { padding-left: 14px; }
+.gtv-when { text-align: right; font-size: 11px; color: var(--gtv-mut); margin-top: 2px; }
+.gtv-fw { display: block; margin-top: 5px; border-left: 3px solid var(--gtv-acc); padding: 3px 8px; font-size: 12px;
+  color: var(--gtv-mut); border-radius: 4px; background: color-mix(in srgb, var(--gtv-acc) 9%, transparent); text-decoration: none; }
+.gtv-row.gtv-flash .gtv-bubble { outline: 2px solid var(--gtv-acc); }
+.gtv-note { align-self: center; font-size: 12px; color: var(--gtv-mut); margin: 6px 0; }
+
+/* Email / Chat toggle next to the subject */
+.gtv-seg { display: inline-flex; vertical-align: middle; margin-left: 12px; border: 1px solid #c4c7c5; border-radius: 999px;
+  overflow: hidden; font: 500 12px/1 "Google Sans", Roboto, system-ui, sans-serif; }
+.gtv-seg button { all: unset; cursor: pointer; padding: 5px 12px; color: #5f6368; }
+.gtv-seg button.gtv-on { background: #1a73e8; color: #fff; }
+.gtv-seg.gtv-dark button { color: #bdc1c6; }
+.gtv-seg.gtv-dark button.gtv-on { background: #8ab4f8; color: #202124; }
+
+/* hide Gmail's message list while chat is on */
+.gtv-hidden { display: none !important; }
+
+/* chat mode with an open reply box: only the box is left in Gmail's list, give it room below the chat */
+.gtv-composing { margin-top: 8px; }

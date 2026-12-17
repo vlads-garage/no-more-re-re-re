@@ -1,0 +1,13 @@
+{
+  "name": "gmail-thread-view",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render": "node prototype/render.mjs",
+    "test": "node tests/check-dupes.mjs samples/*.html",
+    "build": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "linkedom": "*"
+  }
+}
