@@ -1,4 +1,4 @@
-# gmail-thread-view
+# no-more-re-re-re
 
 Goal: a small Firefox add-on that shows the open Gmail thread as a chat view, with only the new text
 of each message (no quoted history, repeated Zendesk comments, forwards).

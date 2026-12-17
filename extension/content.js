@@ -74,7 +74,7 @@
       const target = li.querySelector('.iA, .g6, [email], .zF, .yP') || li.firstElementChild || li;
       clickLikeUser(target);
     }
-    console.info('[gmail-thread-view] expand try', n + 1, { expandAllButton: !!btn,
+    console.info('[no-more-re-re-re] expand try', n + 1, { expandAllButton: !!btn,
       collapsed: list.querySelectorAll('[role="listitem"][aria-expanded="false"]').length });
   }
 
@@ -192,7 +192,7 @@
       setHTML(inner, GTV.renderPosts(posts, myEmail()) +
         (missing > 0 ? `<div class="gtv-note">${missing} message(s) not loaded yet. Use Gmail's "Expand all".</div>` : ''));
     } catch (err) {
-      console.error('[gmail-thread-view]', err);
+      console.error('[no-more-re-re-re]', err);
       setHTML(inner, `<div class="gtv-note">Could not build the chat view: ${GTV.esc(err.message)}</div>`);
     }
   }
